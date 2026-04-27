@@ -1,4 +1,125 @@
 /* Add screen styles below */
-a.active {
-    font-weight: bold;
-}
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+ 
+    /* ── PAGE LAYOUT ── */
+    .page {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      padding: 40px 48px 40px 48px;
+      overflow: hidden;
+    }
+ 
+    /* ── HEADER ── */
+    .brand-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(3rem, 8vw, 6rem);
+      color: #0065CE;
+      line-height: 0.95;
+      letter-spacing: -1px;
+    }
+    .brand-sub {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.2rem, 3vw, 2rem);
+      color: #DB0300;
+      letter-spacing: 1px;
+      margin-top: 4px;
+    }
+ 
+    /* ── NAV LINKS ── */
+    .nav-links {
+      margin-top: 48px;
+    }
+    .nav-links a {
+      display: block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      color: #111;
+      text-decoration: none;
+      line-height: 1.05;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: #0065CE; }
+ 
+    /* ── CIRCLES ── */
+    .circles {
+      position: absolute;
+      bottom: -60px;
+      right: -80px;
+      width: 62vw;
+      max-width: 700px;
+      height: 62vw;
+      max-height: 700px;
+      pointer-events: none;
+    }
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+    }
+    /* Red – top right */
+    .circle-red {
+      width: 72%;
+      height: 72%;
+      background: #DB0300;
+      top: 0;
+      right: 0;
+    }
+    /* Blue – centre */
+    .circle-blue {
+      width: 68%;
+      height: 68%;
+      background: #0065CE;
+      bottom: 12%;
+      right: 14%;
+    }
+    /* Orange – bottom left */
+    .circle-orange {
+      width: 55%;
+      height: 55%;
+      background: #FFA704;
+      bottom: 0;
+      left: 0;
+    }
+ 
+    /* ── FOOTER INFO ── */
+    .footer-info {
+      margin-top: auto;
+      padding-top: 40px;
+      position: relative;
+      z-index: 10;
+    }
+    .footer-info .left a,
+    .footer-info .left p {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: #0065CE;
+      text-decoration: none;
+      display: block;
+      line-height: 1.5;
+    }
+    .footer-info .right {
+      text-align: right;
+    }
+    .footer-info .right .walk-up {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(1.5rem, 3.5vw, 2.4rem);
+      color: #0065CE;
+    }
+    .footer-info .right .address {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #111;
+    }

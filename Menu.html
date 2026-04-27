@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Custard Cup</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.8.1/dist/css/foundation.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .page {
+      position: relative;
+      min-height: 100vh;
+      padding: 40px 48px 40px 48px;
+      overflow: hidden;
+    }
+
+    /* ── HEADER ── */
+    .brand-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(3rem, 8vw, 6rem);
+      color: #0065CE;
+      line-height: 0.95;
+    }
+    .brand-sub {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.2rem, 3vw, 2rem);
+      color: #DB0300;
+      margin-top: 4px;
+    }
+    .page-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: #111;
+      margin-top: 2px;
+    }
+
+    /* ── ORANGE CIRCLE BG ── */
+    .orange-bg {
+      position: absolute;
+      width: 90vw;
+      max-width: 900px;
+      height: 90vw;
+      max-height: 900px;
+      background: #FFA704;
+      border-radius: 50%;
+      bottom: -20vw;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 0;
+    }
+
+    /* Red peek top-right */
+    .red-peek {
+      position: absolute;
+      top: 80px;
+      right: -60px;
+      width: 200px;
+      height: 200px;
+      background: #DB0300;
+      border-radius: 50%;
+      z-index: 0;
+    }
+
+    /* ── CATEGORIES GRID ── */
+    .categories {
+      position: relative;
+      z-index: 1;
+      margin-top: 24px;
+      padding-bottom: 60px;
+    }
+
+    .cat-circle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 50%;
+      background: #0065CE;
+      aspect-ratio: 1;
+      text-align: center;
+      padding: 12px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform 0.15s, background 0.15s;
+      margin: 0 auto;
+      max-width: 160px;
+    }
+    .cat-circle:hover {
+      transform: scale(1.07);
+      background: #003fa3;
+    }
+    .cat-circle span {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(0.7rem, 1.4vw, 0.95rem);
+      color: #111;
+      letter-spacing: 0.5px;
+      line-height: 1.2;
+    }
+
+    /* ── FOOTER ── */
+    .footer-info {
+      margin-top: 40px;
+      position: relative;
+      z-index: 10;
+    }
+    .footer-info a,
+    .footer-info p {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #0065CE;
+      text-decoration: none;
+      display: block;
+      line-height: 1.6;
+    }
+    .footer-address {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #111;
+      text-align: right;
+    }
+
+    .back-link {
+      display: inline-block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0065CE;
+      text-decoration: none;
+      margin-bottom: 8px;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+    /* Grid cell spacing */
+    .cat-cell {
+      padding: 12px 8px;
+      display: flex;
+      justify-content: center;
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Red peek -->
+  <div class="red-peek"></div>
+  <!-- Orange circle BG -->
+  <div class="orange-bg"></div>
+
+  <!-- Header -->
+  <div style="position: relative; z-index: 1;">
+    <a href="index.html" class="back-link">← HOME</a>
+    <div class="brand-title">CUSTARD CUP</div>
+    <div class="brand-sub">FROZEN YOGURT</div>
+    <div class="page-label">MENU</div>
+  </div>
+
+  <!-- Category bubbles -->
+  <div class="categories">
+    <div class="grid-x grid-margin-x small-up-2 medium-up-3 large-up-4 align-center">
+      <div class="cell cat-cell">
+        <a href="cones.html" class="cat-circle"><span>CONES &amp;<br>CUPS</span></a>
+      </div>
+      <div class="cell cat-cell">
+        <a href="menu-detail.html#swirls" class="cat-circle"><span>ARCTIC<br>SWIRLS</span></a>
+      </div>
+      <div class="cell cat-cell">
+        <a href="menu-detail.html#floats" class="cat-circle"><span>FLOATS &amp;<br>COOLERS</span></a>
+      </div>
+      <div class="cell cat-cell">
+        <a href="menu-detail.html#sundaes" class="cat-circle"><span>SUNDAES</span></a>
+      </div>
+      <div class="cell cat-cell">
+        <a href="menu-detail.html#splits" class="cat-circle"><span>BANANA<br>SPLITS</span></a>
+      </div>
+      <div class="cell cat-cell">
+        <a href="menu-detail.html#parfaits" class="cat-circle"><span>PARFAITS</span></a>
+      </div>
+      <div class="cell cat-cell">
+        <a href="menu-detail.html#toppings" class="cat-circle"><span>TOPPINGS</span></a>
+      </div>
+      <div class="cell cat-cell">
+        <a href="menu-detail.html#specialty" class="cat-circle"><span>SPECIALTY<br>ITEMS</span></a>
+      </div>
+      <div class="cell cat-cell">
+        <a href="menu-detail.html#shakes" class="cat-circle"><span>SHAKES &amp;<br>MALTS</span></a>
+      </div>
+      <div class="cell cat-cell">
+        <a href="menu-detail.html#slushes" class="cat-circle"><span>SLUSHES</span></a>
+      </div>
+      <div class="cell cat-cell">
+        <a href="menu-detail.html#beverages" class="cat-circle"><span>BEVERAGES</span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer-info">
+    <div class="grid-x align-middle">
+      <div class="cell auto">
+        <a href="https://x.com/custardcompany">x.com/custardcompany</a>
+        <p>(248) 549-2777</p>
+      </div>
+      <div class="cell shrink footer-address">
+        32922 Woodward Ave, Royal Oak, MI, United States, 48073-0957
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/foundation-sites@6.8.1/dist/js/foundation.min.js"></script>
+<script>$(document).foundation();</script>
+</body>
+</html>

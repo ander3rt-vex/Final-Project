@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — Custard Cup</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.8.1/dist/css/foundation.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800;900&family=Barlow:wght@400;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .page {
+      position: relative;
+      min-height: 100vh;
+      padding: 40px 48px 40px 48px;
+      overflow: hidden;
+    }
+
+    /* ── HEADER ── */
+    .brand-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(3rem, 8vw, 6rem);
+      color: #0065CE;
+      line-height: 0.95;
+    }
+    .brand-sub {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.2rem, 3vw, 2rem);
+      color: #DB0300;
+      margin-top: 4px;
+    }
+    .page-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: #111;
+      margin-top: 2px;
+    }
+
+    /* ── BIG BLUE CIRCLE SECTION ── */
+    .blue-section {
+      position: relative;
+      background: #0065CE;
+      border-radius: 50% 50% 50% 50% / 30% 30% 70% 70%;
+      margin-top: 24px;
+      padding: 60px 48px 80px;
+      overflow: visible;
+    }
+
+    /* Red peek top-right */
+    .blue-section::after {
+      content: '';
+      position: absolute;
+      top: -20px;
+      right: -60px;
+      width: 220px;
+      height: 220px;
+      background: #DB0300;
+      border-radius: 50%;
+      z-index: 0;
+    }
+
+    /* Orange peek bottom-left */
+    .blue-section::before {
+      content: '';
+      position: absolute;
+      bottom: -60px;
+      left: -60px;
+      width: 240px;
+      height: 240px;
+      background: #FFA704;
+      border-radius: 50%;
+      z-index: 0;
+    }
+
+    .about-text {
+      font-family: 'Barlow', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1rem, 2.2vw, 1.35rem);
+      color: #111;
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 36px;
+      position: relative;
+      z-index: 1;
+      line-height: 1.5;
+    }
+
+    /* ── PHOTOS GRID ── */
+    .photos-grid {
+      position: relative;
+      z-index: 1;
+    }
+    .photo-box {
+      background: #eee;
+      border: 3px solid #222;
+      aspect-ratio: 4/3;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .photo-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .photo-placeholder {
+      background: linear-gradient(135deg, #ccc 0%, #aaa 100%);
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: #555;
+      letter-spacing: 1px;
+      text-align: center;
+      padding: 10px;
+    }
+    .photo-wide {
+      max-width: 380px;
+      margin: 20px auto 0;
+    }
+
+    /* ── FOOTER ── */
+    .footer-info {
+      margin-top: 40px;
+      position: relative;
+      z-index: 10;
+    }
+    .footer-info a,
+    .footer-info p {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #0065CE;
+      text-decoration: none;
+      display: block;
+      line-height: 1.6;
+    }
+    .footer-address {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #111;
+      text-align: right;
+    }
+
+    .back-link {
+      display: inline-block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0065CE;
+      text-decoration: none;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+    .back-link:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- Header -->
+  <div>
+    <a href="index.html" class="back-link">← HOME</a>
+    <div class="brand-title">CUSTARD CUP</div>
+    <div class="brand-sub">FROZEN YOGURT</div>
+    <div class="page-label">ABOUT</div>
+  </div>
+
+  <!-- Blue circle section -->
+  <div class="blue-section">
+    <p class="about-text">
+      Located on the iconic Woodward Ave. for over 40 years. Our name has changed a few times but we still serve the BEST frozen Custard and Yogurt on the strip!
+    </p>
+
+    <!-- 3 top photos -->
+    <div class="photos-grid">
+      <div class="grid-x grid-margin-x">
+        <div class="cell small-12 medium-4">
+          <div class="photo-box">
+            <div class="photo-placeholder">STOREFRONT<br/>EXTERIOR</div>
+          </div>
+        </div>
+        <div class="cell small-12 medium-4">
+          <div class="photo-box">
+            <div class="photo-placeholder">CUSTARD &amp; CO.<br/>SIGN BOARD</div>
+          </div>
+        </div>
+        <div class="cell small-12 medium-4">
+          <div class="photo-box">
+            <div class="photo-placeholder">ARCTIC SWIRL<br/>WINDOW</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 1 wide bottom photo -->
+      <div class="grid-x grid-margin-x">
+        <div class="cell small-12 medium-6 medium-offset-3">
+          <div class="photo-box" style="margin-top: 20px;">
+            <div class="photo-placeholder">WALK-UP WINDOW<br/>32522</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div class="footer-info">
+    <div class="grid-x align-middle" style="margin-top: 20px;">
+      <div class="cell auto">
+        <a href="https://x.com/custardcompany">x.com/custardcompany</a>
+        <p>(248) 549-2777</p>
+      </div>
+      <div class="cell shrink footer-address">
+        32922 Woodward Ave, Royal Oak, MI, United States, 48073-0957
+      </div>
+    </div>
+  </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/foundation-sites@6.8.1/dist/js/foundation.min.js"></script>
+<script>$(document).foundation();</script>
+</body>
+</html>
