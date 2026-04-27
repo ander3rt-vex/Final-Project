@@ -1,5 +1,10 @@
-/* Add screen styles below */
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+html, body {
+position: relative;
+min-width: 1450px;
+min-height: 1885px;
+height: 100%;  
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: 'Barlow', sans-serif;
       background: #fff;
@@ -7,7 +12,6 @@
       overflow-x: hidden;
     }
  
-    /* ── PAGE LAYOUT ── */
     .page {
       position: relative;
       min-height: 100vh;
@@ -17,7 +21,6 @@
       overflow: hidden;
     }
  
-    /* ── HEADER ── */
     .brand-title {
       font-family: 'Barlow Condensed', sans-serif;
       font-weight: 900;
@@ -34,8 +37,15 @@
       letter-spacing: 1px;
       margin-top: 4px;
     }
+
+    .page-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: #111;
+      margin-top: 2px;
+    }
  
-    /* ── NAV LINKS ── */
     .nav-links {
       margin-top: 48px;
     }
@@ -51,7 +61,6 @@
     }
     .nav-links a:hover { color: #0065CE; }
  
-    /* ── CIRCLES ── */
     .circles {
       position: absolute;
       bottom: -60px;
@@ -66,32 +75,31 @@
       position: absolute;
       border-radius: 50%;
     }
-    /* Red – top right */
+    
     .circle-red {
-      width: 72%;
-      height: 72%;
+      width: 75%;
+      height: 75%;
       background: #DB0300;
-      top: 0;
-      right: 0;
+      top: 30%;
+      right: 150%;
     }
-    /* Blue – centre */
+    
     .circle-blue {
       width: 68%;
       height: 68%;
       background: #0065CE;
-      bottom: 12%;
-      right: 14%;
+      bottom: 1%;
+      right: 200%;
     }
-    /* Orange – bottom left */
+    
     .circle-orange {
       width: 55%;
       height: 55%;
       background: #FFA704;
-      bottom: 0;
-      left: 0;
+      bottom: 1%;
+      left: -200%;
     }
  
-    /* ── FOOTER INFO ── */
     .footer-info {
       margin-top: auto;
       padding-top: 40px;
@@ -122,4 +130,84 @@
       font-weight: 700;
       font-size: 0.95rem;
       color: #111;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Barlow', sans-serif;
+      background: #fff;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    .page {
+      position: relative;
+      min-height: 100vh;
+      padding: 40px 48px 40px 48px;
+      overflow: hidden;
+    }
+
+
+    .brand-title {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(3rem, 8vw, 6rem);
+      color: #0065CE;
+      line-height: 0.95;
+    }
+    .brand-sub {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: clamp(1.2rem, 3vw, 2rem);
+      color: #DB0300;
+      margin-top: 4px;
+    }
+    .page-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: #111;
+      margin-top: 2px;
+    }
+
+  
+    .footer-info {
+      margin-top: 40px;
+      position: relative;
+      z-index: 10;
+    }
+    .footer-info a,
+    .footer-info p {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #0065CE;
+      text-decoration: none;
+      display: block;
+      line-height: 1.6;
+    }
+    .footer-address {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: #111;
+      text-align: right;
+    }
+
+    .back-link {
+      display: inline-block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 1rem;
+      color: #0065CE;
+      text-decoration: none;
+      margin-bottom: 8px;
+    }
+    .back-link:hover { text-decoration: underline; }
+
+  
+    .cat-cell {
+      padding: 12px 8px;
+      display: flex;
+      justify-content: center;
     }
